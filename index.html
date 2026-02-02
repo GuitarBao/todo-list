@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <!-- 移动端适配，必备 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToDo List 待办清单</title>
+  <!-- 引入CSS样式 -->
+  <link rel="stylesheet" href="style.css">
+  <!-- 可选：引入字体图标（删除按钮用，不用自己做样式） -->
+  <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="todo-container">
+    <h1>ToDo List</h1>
+    <!-- 添加待办区域 -->
+    <div class="todo-add">
+      <input type="text" id="todo-input" placeholder="请输入待办事项，按回车或点击添加">
+      <button id="add-btn">添加</button>
+    </div>
+
+    <!-- 筛选栏 -->
+    <div class="todo-filter">
+      <button class="filter-btn active" data-type="all">全部</button>
+      <button class="filter-btn" data-type="undone">未完成</button>
+      <button class="filter-btn" data-type="done">已完成</button>
+    </div>
+
+    <!-- 待办列表区域 -->
+    <ul id="todo-list"></ul>
+
+    <!-- 清空按钮 -->
+    <button id="clear-btn">清空所有待办</button>
+  </div>
+
+  <!-- 引入JS逻辑，放在body最后，确保DOM加载完成再执行JS -->
+  <script src="script.js"></script>
+</body>
+</html>

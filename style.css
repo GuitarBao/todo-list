@@ -1,0 +1,161 @@
+/* 样式重置，消除浏览器默认边距和样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Microsoft Yahei", sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+/* 主容器 */
+.todo-container {
+  width: 100%;
+  max-width: 600px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.todo-container h1 {
+  text-align: center;
+  color: #2f54eb;
+  margin-bottom: 20px;
+}
+
+/* 添加待办区域 */
+.todo-add {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#todo-input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+#todo-input:focus {
+  border-color: #2f54eb;
+}
+
+.add-btn, #clear-btn {
+  padding: 0 20px;
+  background: #2f54eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-btn:hover, #clear-btn:hover {
+  background: #1d39c4;
+}
+
+/* 筛选栏 */
+.todo-filter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 6px 16px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+/* 激活的筛选按钮样式 */
+.filter-btn.active {
+  background: #2f54eb;
+  color: white;
+  border-color: #2f54eb;
+}
+
+/* 待办列表 */
+#todo-list {
+  list-style: none;
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+/* 单条待办项 */
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  justify-content: space-between;
+}
+
+/* 完成的待办项样式 */
+.todo-item.done {
+  background: #f8f9fa;
+  color: #909399;
+}
+
+.todo-item.done .todo-content {
+  text-decoration: line-through;
+}
+
+.todo-content {
+  flex: 1;
+  font-size: 14px;
+}
+
+/* 删除按钮 */
+.del-btn {
+  border: none;
+  background: transparent;
+  color: #ff4d4f;
+  cursor: pointer;
+  font-size: 16px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background 0.3s;
+}
+
+.del-btn:hover {
+  background: #fef0f0;
+}
+
+#clear-btn {
+  width: 100%;
+  padding: 12px 0;
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 2px;
+  background: #ccc;
+}
